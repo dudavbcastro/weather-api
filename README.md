@@ -5,7 +5,7 @@ API REST desenvolvida com Spring Boot que consulta dados meteorológicos utiliza
 ## Tecnologias
 
 - Java
-- Sprint Boot
+- Spring Boot
 - Maven
 - OpenWeather API
 
